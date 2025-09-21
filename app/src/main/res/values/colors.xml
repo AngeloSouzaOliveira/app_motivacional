@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ========== PALETA PRINCIPAL PARA O LAYOUT ========== -->
+
+    <!-- Background: Tom rosa suave harmonioso -->
+    <color name="background_main">#FCF5F8</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="background_input">#FFFFFF</color>
+
+    <!-- Cores Primárias: Usando esquema complementar -->
+    <color name="primary">#D81B60</color>          <!-- Rosa vibrante para botão "Atualizar" -->
+    <color name="primary_dark">#AD1457</color>      <!-- Rosa escuro para pressed state -->
+    <color name="primary_light">#F06292</color>     <!-- Rosa claro para variações -->
+
+    <!-- Cores Secundárias: Verde-azulado complementar -->
+    <color name="secondary">#26A69A</color>         <!-- Para ícones e elementos secundários -->
+    <color name="secondary_light">#80CBC4</color>   <!-- Para speech bubble -->
+    <color name="secondary_dark">#00695C</color>    <!-- Para estados ativos -->
+
+    <!-- Cor de Destaque: Roxo harmonioso -->
+    <color name="accent">#8E24AA</color>            <!-- Para logo_iv e destaques -->
+    <color name="accent_light">#CE93D8</color>      <!-- Para variações suaves -->
+
+
+    <!-- ========== CORES DE TEXTO ========== -->
+
+    <!-- Texto principal -->
+    <color name="text_primary">#212121</color>      <!-- "Olá, diga o seu nome" -->
+    <color name="text_secondary">#757575</color>    <!-- Textos secundários -->
+    <color name="text_hint">#BDBDBD</color>         <!-- "Digite seu nome..." -->
+
+    <!-- Texto em botões -->
+    <color name="text_on_primary">#FFFFFF</color>   <!-- Texto no botão "Atualizar" -->
+    <color name="text_on_secondary">#FFFFFF</color> <!-- Texto em elementos secundários -->
+
+
+    <!-- ========== APLICAÇÃO ESPECÍFICA DOS ELEMENTOS ========== -->
+
+    <!-- Speech Bubble -->
+    <color name="speech_bubble">#80CBC4</color>     <!-- Verde-azulado suave -->
+    <color name="speech_bubble_stroke">#26A69A</color>
+
+    <!-- Botão logo_iv -->
+    <color name="logo_button_bg">#8E24AA</color>    <!-- Roxo -->
+    <color name="logo_button_text">#FFFFFF</color>
+
+    <!-- Campo de entrada -->
+    <color name="input_background">#FFFFFF</color>
+    <color name="input_stroke">#E0E0E0</color>
+    <color name="input_stroke_focused">#D81B60</color>
+
+    <!-- Botão Atualizar -->
+    <color name="update_button_bg">#D81B60</color>  <!-- Rosa vibrante -->
+    <color name="update_button_pressed">#AD1457</color>
+    <color name="update_button_text">#FFFFFF</color>
+
+
+    <!-- ========== ESTADOS INTERATIVOS ========== -->
+
+    <!-- Ripple effects -->
+    <color name="ripple_primary">#33D81B60</color>  <!-- 20% opacity do primary -->
+    <color name="ripple_secondary">#3326A69A</color>
+
+    <!-- Sombras suaves -->
+    <color name="shadow_light">#1A000000</color>    <!-- 10% opacity -->
+    <color name="shadow_medium">#33000000</color>   <!-- 20% opacity -->
+
+
+    <!-- ========== CORES NEUTRAS COMPLEMENTARES ========== -->
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#E0E0E0</color>
+    <color name="gray_dark">#9E9E9E</color>
+
+</resources>
